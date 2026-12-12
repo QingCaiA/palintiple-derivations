@@ -1,0 +1,7 @@
+name = "symmetric_palintiples"
+version = "1.0.0"
+defaultTargets = ["Palintiples"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Palintiples"

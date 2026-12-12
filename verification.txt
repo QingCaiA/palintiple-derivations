@@ -1,0 +1,240 @@
+SHA-256 of proof and verification inputs in LF format
+bcdf0dc3adc8e8c9e83937081a6b1fb943da7c4abe8fc269c41d37008d6fefe1  Palintiples.lean
+6016dadc3703dcd2d2e6ac5ec8dc9473eb2a8792832b9c31babed06bddeefee3  Palintiples/Blocks.lean
+6caaca24f6385f7d1941ae079e5a5a1ae5f016c175eef34223a2874661697403  Palintiples/Boundary.lean
+61e6481dec440be5d322ca02899ccccd55f9af4d907a7f33b6869fbd77740a8b  Palintiples/Core.lean
+4f50d42007c34678d12a4384c56a579bb6402d91343116baaea8c929bc799384  Palintiples/Correction.lean
+28bf91d0a260ad8f83ec93d13c54c52d57dcb4081e47e65d6af4744cb86a4c57  Palintiples/Cyclic.lean
+59c05d43ca3888fa0cf23afebb24f70c3b16cd29e9098d5508090ba0ba3b3d2e  Palintiples/Depth.lean
+d3c15467c6aca59cf3863cfb2575a3b0665c93695324375c0fa2bb47cb1314d9  Palintiples/Examples.lean
+9ddbe7176d474b548457986a7ce4c146fbb0cce7393b506b0c60ae753d6a2dad  Palintiples/Hoey.lean
+0c75e8784e1709faaecfae4ad9e214509bc07b6f4b81e4f7f7ca433191ea2750  Palintiples/Lift.lean
+36ae35d39d55e96d8c6e5a8398e260d84d8f8ef25050e5595600900b47a37d08  Palintiples/Padding.lean
+a56b12b60ebd8fce6cb7f7a09d5ca339581830318f3dcec257f341dfd50ab613  Palintiples/Realize.lean
+875c4c6443642e080284e2d09ea20627c15b109db9e2ee8b5f25c70fa58e13d8  Palintiples/Reduction.lean
+3838ba133945c5ed33f50ee1e8135e1ad4089635a34a20c81e5e5642aacdfd80  Palintiples/Residue.lean
+8c3b6ad730baaa810bdb11a27a57008764ce87892f2d24c91ef95841414bad25  Palintiples/Sharp.lean
+6cba9d6f7901bac6fa0e30d01fdadc34d8801a572c20a6de9780e4e1cf21bff6  Palintiples/Shift.lean
+1898fe7971af35b17d7bcdd0687de8c311fcba172314f41fea8dda6f332c4b89  Palintiples/Spectrum.lean
+d2d073b62845c4979f175dfccd6c8efda86a88ec43a837c95342d9b725c1ed44  Palintiples/Statement.lean
+1a153122bf15bedd8539d1c4baa91199e0598253c7f051960cbf64cc94ba0884  Palintiples/Sufficient.lean
+81141cdd29d5ca485816537286f0589d80dfb687fdc3c28e36ea696f84449ae0  Palintiples/Template.lean
+abec8b2059741c9b1fac1f9db9f444aace7b7b3b8bc75d7b7fd91122c673798a  Palintiples/Value.lean
+5717deff529240dd9757d3073148356d8f9ebfa1e35d71725599a5f2136560f2  Audit.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+33f190f1373620694fa895332596128bcd7a8f2cd30776d07caf64e8be3d8587  lakefile.toml
+bccdf923bbeec09f85332f49efb824c5130ac9b00f3eb2f0f9425db1430c51fe  lake-manifest.json
+2ec42673476926151cd502c29e0e22df23d714f067f0c619ceb492c27ee60617  verify.mjs
+Modules 21, explicit theorem declarations 90 public and 53 private. Source scan passed.
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+$ lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+exit 0
+$ lake build
+✔ [2/44] Built Palintiples.Value (2.3s)
+✔ [4/44] Built Palintiples.Core (2.3s)
+✔ [6/44] Built Palintiples.Depth (2.3s)
+✔ [8/44] Built Palintiples.Blocks (2.3s)
+✔ [10/44] Built Palintiples.Reduction (1.6s)
+✔ [12/44] Built Palintiples.Shift (1.5s)
+✔ [14/44] Built Palintiples.Examples (1.5s)
+✔ [16/44] Built Palintiples.Realize (1.6s)
+✔ [18/44] Built Palintiples.Statement (1.2s)
+✔ [20/44] Built Palintiples.Spectrum (1.0s)
+✔ [22/44] Built Palintiples.Boundary (2.2s)
+✔ [24/44] Built Palintiples.Padding (2.2s)
+✔ [26/44] Built Palintiples.Cyclic (2.2s)
+✔ [28/44] Built Palintiples.Template (2.2s)
+✔ [30/44] Built Palintiples.Lift (2.1s)
+✔ [32/44] Built Palintiples.Correction (2.0s)
+✔ [34/44] Built Palintiples.Sharp (1.5s)
+✔ [36/44] Built Palintiples.Sufficient (1.8s)
+✔ [38/44] Built Palintiples.Hoey (1.5s)
+✔ [40/44] Built Palintiples.Residue (1.4s)
+✔ [42/44] Built Palintiples (1.5s)
+Build completed successfully (44 jobs).
+exit 0
+$ lake env lean -DwarningAsError=true Audit.lean
+Palintiples.binary_exists : #[propext, Classical.choice, Quot.sound]
+Palintiples.blocks : #[propext, Classical.choice, Quot.sound]
+Palintiples.boundary : #[propext, Classical.choice, Quot.sound]
+Palintiples.carry_eq : #[propext, Quot.sound]
+Palintiples.classification : #[propext, Classical.choice, Quot.sound]
+Palintiples.content_iff : #[propext, Quot.sound]
+Palintiples.content_scale : #[propext, Quot.sound]
+Palintiples.coprime_base : #[propext, Classical.choice, Quot.sound]
+Palintiples.coprime_reverse : #[propext, Classical.choice, Quot.sound]
+Palintiples.corrected : #[propext, Classical.choice, Quot.sound]
+Palintiples.depth : #[propext, Classical.choice, Quot.sound]
+Palintiples.depth_example : #[propext, Classical.choice, Quot.sound]
+Palintiples.derived_iff : #[propext, Quot.sound]
+Palintiples.disjoint : #[propext, Classical.choice, Quot.sound]
+Palintiples.first_residue : #[propext, Classical.choice, Quot.sound]
+Palintiples.flip_pad : #[propext, Quot.sound]
+Palintiples.four_pairs_min : #[propext, Classical.choice, Quot.sound]
+Palintiples.hoey : #[propext, Classical.choice, Quot.sound]
+Palintiples.holt_iff : #[propext, Classical.choice, Quot.sound]
+Palintiples.holt_one : #[propext, Classical.choice, Quot.sound]
+Palintiples.holt_three : #[propext, Classical.choice, Quot.sound]
+Palintiples.involution_iff : #[propext, Classical.choice, Quot.sound]
+Palintiples.lift_iff : #[propext, Quot.sound]
+Palintiples.local_obstruction : #[propext, Classical.choice, Quot.sound]
+Palintiples.local_to_global : #[propext, Classical.choice, Quot.sound]
+Palintiples.makeLift : #[propext, Classical.choice, Quot.sound]
+Palintiples.modulus_eq : #[propext, Classical.choice, Quot.sound]
+Palintiples.no_higher_derivation : #[propext, Classical.choice, Quot.sound]
+Palintiples.no_higher_reverse_derivation : #[propext, Classical.choice, Quot.sound]
+Palintiples.pad_at : #[propext]
+Palintiples.pad_end : #[propext, Quot.sound]
+Palintiples.pad_lt : #[]
+Palintiples.padding_bound : #[propext, Classical.choice, Quot.sound]
+Palintiples.realize : #[propext, Classical.choice, Quot.sound]
+Palintiples.rev_inv : #[propext, Classical.choice, Quot.sound]
+Palintiples.rho_hoey : #[propext, Classical.choice, Quot.sound]
+Palintiples.same_type : #[propext, Classical.choice, Quot.sound]
+Palintiples.shifted_all_binary : #[propext, Classical.choice, Quot.sound]
+Palintiples.shifted_counterexamples : #[propext, Classical.choice, Quot.sound]
+Palintiples.simultaneous : #[propext, Classical.choice, Quot.sound]
+Palintiples.spectrum : #[propext, Classical.choice, Quot.sound]
+Palintiples.stronger_depth : #[propext, Classical.choice, Quot.sound]
+Palintiples.symmetric_exists : #[propext, Classical.choice, Quot.sound]
+Palintiples.table_counterexample : #[propext, Classical.choice, Quot.sound]
+Palintiples.two_digits : #[propext, Classical.choice, Quot.sound]
+Palintiples.unique_lift : #[propext, Classical.choice, Quot.sound]
+Palintiples.universal_binary : #[propext, Classical.choice, Quot.sound]
+Palintiples.v1_coprime_counterexample : #[propext, Classical.choice, Quot.sound]
+Palintiples.v1_product_counterexample : #[propext]
+Palintiples.value_iff_columns : #[propext, Quot.sound]
+Palintiples.CarryBlock.block : #[]
+Palintiples.CarryBlock.fits : #[]
+Palintiples.CarryBlock.high : #[]
+Palintiples.CarryBlock.low : #[]
+Palintiples.Columns.aligned_of_base : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.alignment : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.base_eq : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.binary : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.binary_branches : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.binary_iff_dvd : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.bound : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.bridge : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.canonical : #[propext, Quot.sound]
+Palintiples.Columns.col : #[]
+Palintiples.Columns.conjecture_one : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.digits : #[]
+Palintiples.Columns.ends : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.first : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.first_max : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.first_pos : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.forward_lift : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.hb : #[]
+Palintiples.Columns.hn : #[]
+Palintiples.Columns.inv : #[]
+Palintiples.Columns.lead : #[]
+Palintiples.Columns.no_two_high_zeros : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.pair : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.pattern : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.primitive : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.reduced : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.reverse_lift : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.shift_dvd : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.shifted : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.start : #[]
+Palintiples.Columns.stop : #[]
+Palintiples.Columns.swap : #[]
+Palintiples.Columns.units : #[]
+Palintiples.Columns.units_carry_pos : #[propext, Classical.choice, Quot.sound]
+Palintiples.Columns.word : #[propext, Quot.sound]
+Palintiples.Cyclic.allPositive : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.bases : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.construct : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.criterion : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.derive : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.indefinite : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.leastBase : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.necessary : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.outputBounds : #[propext, Classical.choice, Quot.sound]
+Palintiples.Cyclic.rotate_perm : #[propext, Quot.sound]
+Palintiples.Cyclic.unique : #[propext, Classical.choice, Quot.sound]
+Palintiples.Lift.asymmetric : #[propext, Quot.sound]
+Palintiples.Lift.endpoints : #[propext, Classical.choice, Quot.sound]
+Palintiples.Pattern.base : #[]
+Palintiples.Pattern.bits : #[]
+Palintiples.Pattern.columns : #[propext, Classical.choice, Quot.sound]
+Palintiples.Pattern.first : #[]
+Palintiples.Pattern.formula : #[]
+Palintiples.Pattern.last : #[]
+Palintiples.Pattern.penult : #[]
+Palintiples.Pattern.runs : #[]
+Palintiples.Pattern.start : #[]
+Palintiples.Pattern.stop : #[]
+Palintiples.Pattern.symm : #[]
+Palintiples.ProductWord.columns : #[propext, Quot.sound]
+Palintiples.ProductWord.digits : #[]
+Palintiples.ProductWord.eqn : #[]
+Palintiples.ProductWord.hb : #[]
+Palintiples.ProductWord.hn : #[]
+Palintiples.ProductWord.inv : #[]
+Palintiples.ProductWord.lead : #[]
+Palintiples.ProductWord.swap : #[]
+Palintiples.ProductWord.units : #[]
+Palintiples.carry.eq_1 : #[]
+Palintiples.carry.eq_2 : #[]
+Palintiples.content.eq_1 : #[]
+Palintiples.content.eq_2 : #[]
+Palintiples.modulus.eq_1 : #[]
+Palintiples.pad.eq_1 : #[]
+Palintiples.pad.eq_2 : #[]
+Palintiples.rev.eq_1 : #[]
+Palintiples.value.eq_1 : #[]
+Palintiples.value.eq_2 : #[]
+Palintiples.Cyclic.Derived.base : #[]
+Palintiples.Cyclic.Derived.eqn : #[]
+Palintiples.Cyclic.Derived.given : #[]
+Palintiples.Cyclic.Derived.valid : #[]
+Palintiples.Cyclic.Seed.base : #[]
+Palintiples.Cyclic.Seed.nonzero : #[]
+Palintiples.Cyclic.Seed.valid : #[]
+Palintiples.Cyclic.output.eq_1 : #[]
+Palintiples.Cyclic.prescribed.eq_1 : #[]
+Palintiples.Cyclic.rotate.eq_1 : #[]
+Palintiples.Cyclic.Seed.mk.inj : #[]
+Palintiples.Cyclic.Seed.mk.injEq : #[propext]
+Palintiples.Cyclic.Seed.mk.sizeOf_spec : #[]
+PASS 767 project declarations checked. Listed 145 visible theorem names.
+'Palintiples.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.hoey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.rho_hoey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.first_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.padding_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.no_higher_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.no_higher_reverse_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.Cyclic.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.Cyclic.bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.Cyclic.allPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.Cyclic.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.Cyclic.leastBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.Cyclic.indefinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.holt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.holt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.holt_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.symmetric_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.shifted_counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.binary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.shifted_all_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.local_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.stronger_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.four_pairs_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.involution_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palintiples.universal_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lake env leanchecker --fresh -v Palintiples
+replaying Palintiples with --fresh
+exit 0
+PASS build, axiom allowlist and fresh kernel replay
