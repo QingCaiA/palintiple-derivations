@@ -1,6 +1,6 @@
-# Which digit reversals can be used as carries?
+# Hoey and reverse-Hoey derivations of palintiples
 
-**An exact classification of Hoey and reverse-Hoey derivations in Lean 4**
+The Hoey and reverse-Hoey constructions prescribe the digits of a symmetric palintiple as the carries of a longer reversal product, in forward or reverse order. The Lean 4 classification gives the exact admissible bases in each case. Every valid target has multiplier equal to the source base, and its digits are unique once the parameters and carry order are fixed.
 
 [中文摘要](ZH.md) · [Proof and statement guide](RESULTS.md) · [Literature and priority](PRIORITY.md) · [Kernel transcript](verification.txt)
 
@@ -8,7 +8,7 @@ A palintiple is a positive integer equal to $n$ times its base-$b$ digit reversa
 
 Holt asked whether his constructions exhaust two families in which the source digits become the carry string of a longer reversal product. The question is explicit in [the November 2014 preprint, §5](https://arxiv.org/pdf/1412.0231v1.pdf#page=12) and [INTEGERS 16 (2016), A27, §7](https://math.colgate.edu/~integers/q27/q27.pdf#page=15).
 
-## Answer
+## Necessary and sufficient conditions
 
 Fix **any** symmetric source. Ask for a $(k+2)$-digit target with multiplier $N$, base $B$, and prescribed carries $C_1,\ldots,C_{k+1}$. As usual $C_0=C_{k+2}=0$. Put $M=b^2-1$. The following conditions are necessary and sufficient.
 
